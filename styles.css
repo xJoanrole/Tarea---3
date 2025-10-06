@@ -1,0 +1,66 @@
+/* styles.css */
+
+/* Estilo para todo el cuerpo de la página */
+body {
+    font-family: 'Arial', Times, serif; /* Fuente legible */
+    background-color: #f4f4f4; /* Color de fondo gris claro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Centra el formulario en la pantalla */
+}
+
+/* Estilo del contenedor del formulario */
+.form-container {
+    background-color: #ffffff; /* Fondo blanco */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    width: 300px;
+}
+
+/* Estilo para los encabezados */
+h1 {
+    text-align: center;
+    color: #333; /* Color gris oscuro para el texto */
+}
+
+/* Estilo de cada grupo de entrada */
+.input-group {
+    margin-bottom: 15px; /* Espaciado entre los campos */
+}
+
+/* Estilo para las etiquetas */
+label {
+    display: block; /* Hace que las etiquetas estén en su propia línea */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555; /* Color gris medio para las etiquetas */
+}
+
+/* Estilo para los campos de entrada */
+input[type="text"], input[type="email"], input[type="tel"] {
+    width: 100%; /* Hace que el input ocupe todo el ancho disponible */
+    padding: 8px;
+    margin: 5px 0 10px 0; /* Espaciado interno y externo */
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 4px; /* Bordes redondeados */
+    box-sizing: border-box; /* Incluye padding y border dentro del ancho */
+}
+
+/* Estilo para el botón */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50; /* Color verde */
+    color: white;
+    border: none;
+    border-radius: 4px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor cuando pasa sobre el botón */
+}
+
+button:hover {
+    background-color: #45a049; /* Cambia el color al pasar el ratón */
+}

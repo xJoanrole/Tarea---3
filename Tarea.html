@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingreso de Datos de Cliente</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Enlazamos el archivo CSS -->
+</head>
+<body>
+
+    <!-- Contenedor principal del formulario -->
+    <div class="form-container">
+        <h1>Formulario de Ingreso de Datos</h1>
+
+        <!-- Formulario para ingresar datos -->
+        <form id="clienteForm" action="javascript:void(0);"> <!-- El formulario no enviará datos a ningún servidor -->
+            <div class="input-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre" required> <!-- Campo de texto para nombre -->
+            </div>
+            <div class="input-group">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Introduce tu apellido" required> <!-- Campo de texto para nombre -->
+            </div>
+            <div class="input-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="Introduce tu email" required> <!-- Campo para email -->
+            </div>
+            <div class="input-group">
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Introduce tu teléfono" required> <!-- Campo para teléfono -->
+            </div>
+            <div class="input-group">
+                <label for="direccion">Dirección:</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Introduce tu dirección" required> <!-- Campo para dirección -->
+            </div>
+            
+            <!-- Botón para enviar el formulario -->
+            <button type="submit" onclick="submitForm()">Enviar</button>
+        </form>
+
+        <!-- Aquí se mostrarán los datos ingresados -->
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script> <!-- Enlazamos el archivo JavaScript -->
+
+</body>
+</html>
